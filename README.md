@@ -1,3 +1,5 @@
+![AI-mentor-personality-engineering](assets/banner.svg)
+
 # Mentor Personality Engineering
 
 **Designing a psychologically coherent AI mentor — stage by stage, stress-tested for internal consistency, and hardened against its own contradictions.**
